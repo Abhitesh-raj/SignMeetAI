@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: signmeetai-backend
+    env: python
+    rootDir: backend
+    buildCommand: "chmod +x render-build.sh && ./render-build.sh"
+    startCommand: "daphne -b 0.0.0.0 -p $PORT SignMeetAi_backend.asgi:application"
+    envVars:
+      - key: DEBUG
+        value: "False"
+      - key: SECRET_KEY
+        generateValue: true
+      - key: MONGODB_URI
+        sync: false
+      - key: ALLOWED_HOSTS
+        value: ".onrender.com"
+      - key: CORS_ALLOWED_ORIGINS
+        sync: false

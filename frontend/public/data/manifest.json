@@ -1,0 +1,124 @@
+{
+    "templates": [
+        {
+            "name": "HELLO",
+            "path": "/data/Hello.png"
+        },
+        {
+            "name": "BAD",
+            "path": "/data/word_signs/bad.png"
+        },
+        {
+            "name": "COME",
+            "path": "/data/word_signs/come.png"
+        },
+        {
+            "name": "EAT_FOOD",
+            "path": "/data/word_signs/eat_food.png"
+        },
+        {
+            "name": "FINE",
+            "path": "/data/word_signs/fine.png"
+        },
+        {
+            "name": "FRIEND",
+            "path": "/data/word_signs/friend.png"
+        },
+        {
+            "name": "GO",
+            "path": "/data/word_signs/go.png"
+        },
+        {
+            "name": "GOOD",
+            "path": "/data/word_signs/good.png"
+        },
+        {
+            "name": "HAPPY",
+            "path": "/data/word_signs/happy.png"
+        },
+        {
+            "name": "HELP",
+            "path": "/data/word_signs/help.png"
+        },
+        {
+            "name": "I",
+            "path": "/data/word_signs/i.png"
+        },
+        {
+            "name": "I_LOVE_YOU",
+            "path": "/data/word_signs/i_love_you.png"
+        },
+        {
+            "name": "MORE",
+            "path": "/data/word_signs/more.png"
+        },
+        {
+            "name": "NAME",
+            "path": "/data/word_signs/name.png"
+        },
+        {
+            "name": "NO",
+            "path": "/data/word_signs/no.png"
+        },
+        {
+            "name": "OKAY",
+            "path": "/data/word_signs/okay.png"
+        },
+        {
+            "name": "PLEASE",
+            "path": "/data/word_signs/please.png"
+        },
+        {
+            "name": "SAD",
+            "path": "/data/word_signs/sad.png"
+        },
+        {
+            "name": "SORRY",
+            "path": "/data/word_signs/sorry.png"
+        },
+        {
+            "name": "STOP",
+            "path": "/data/word_signs/stop.png"
+        },
+        {
+            "name": "THANK_YOU",
+            "path": "/data/word_signs/thank_you.png"
+        },
+        {
+            "name": "UNDERSTAND",
+            "path": "/data/word_signs/understand.png"
+        },
+        {
+            "name": "US",
+            "path": "/data/word_signs/us.png"
+        },
+        {
+            "name": "WANT",
+            "path": "/data/word_signs/want.png"
+        },
+        {
+            "name": "WATER",
+            "path": "/data/word_signs/water.png"
+        },
+        {
+            "name": "WE",
+            "path": "/data/word_signs/we.png"
+        },
+        {
+            "name": "WHAT",
+            "path": "/data/word_signs/what.png"
+        },
+        {
+            "name": "WHERE",
+            "path": "/data/word_signs/where.png"
+        },
+        {
+            "name": "YES",
+            "path": "/data/word_signs/yes.png"
+        },
+        {
+            "name": "YOU",
+            "path": "/data/word_signs/you.png"
+        }
+    ]
+}
